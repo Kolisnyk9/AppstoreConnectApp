@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: File & folder naming help
+    url: https://github.com/Kolisnyk9/AppstoreConnectApp/blob/main/docs/FILE_FORMATS.md
+    about: How to name screenshots, previews, header/search assets and JSON before opening an issue.
